@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/dbt-ae-exam-prep/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
